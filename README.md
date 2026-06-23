@@ -7,8 +7,8 @@
 ![Tests](https://img.shields.io/badge/tests-14%20passing-success)
 ![License](https://img.shields.io/badge/license-MIT-blue)
 
-🔗 **Live demo:** _coming soon_
-📜 **Contract (Sepolia):** _deploy pending_
+🔗 **Live demo:** https://split-safe-b6.netlify.app
+📜 **Contract (Sepolia):** [0xF2c4de2b151fcc17eaee6aFe992E57689F297C2C](https://sepolia.etherscan.io/address/0xF2c4de2b151fcc17eaee6aFe992E57689F297C2C)
 
 ---
 
